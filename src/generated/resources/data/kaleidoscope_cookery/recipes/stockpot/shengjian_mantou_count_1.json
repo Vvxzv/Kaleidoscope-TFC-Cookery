@@ -1,0 +1,16 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "empty_carrier": true,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:stuffed_dough_food"
+      }
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:shengjian_mantou"
+  }
+}

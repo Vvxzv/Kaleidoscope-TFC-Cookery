@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "forge:cobblestone"
+    },
+    "b": {
+      "item": "tfc:thatch"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aba"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:stove"
+  }
+}

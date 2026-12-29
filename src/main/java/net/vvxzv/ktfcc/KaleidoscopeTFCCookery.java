@@ -9,9 +9,9 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.vvxzv.ktfcc.common.loot.modifiers.LootModifiers;
 import net.vvxzv.ktfcc.common.loot.conditions.LootConditions;
 import net.vvxzv.ktfcc.common.registry.BlockEntities;
-import net.vvxzv.ktfcc.common.registry.Blocks;
+import net.vvxzv.ktfcc.common.registry.KTCBlocks;
 import net.vvxzv.ktfcc.common.registry.CreativeTab;
-import net.vvxzv.ktfcc.common.registry.Items;
+import net.vvxzv.ktfcc.common.registry.KTCItems;
 import net.vvxzv.ktfcc.common.utils.FoodTraits;
 import net.vvxzv.ktfcc.network.PacketHandler;
 
@@ -23,8 +23,8 @@ public class KaleidoscopeTFCCookery {
     public KaleidoscopeTFCCookery() {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
-        Blocks.BLOCKS.register(modEventBus);
-        Items.ITEMS.register(modEventBus);
+        KTCBlocks.BLOCKS.register(modEventBus);
+        KTCItems.ITEMS.register(modEventBus);
         BlockEntities.BLOCK_ENTITIES.register(modEventBus);
         LootConditions.LOOT_CONDITIONS.register(modEventBus);
         LootModifiers.LOOT_MODIFIER_SERIALIZERS.register(modEventBus);

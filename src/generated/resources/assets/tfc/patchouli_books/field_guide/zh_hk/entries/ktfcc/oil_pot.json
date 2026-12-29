@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "ktfcc:oil_pot",
+  "name": "油壺",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:oil_pot,kaleidoscope_cookery:kitchen_shovel",
+      "text": "值得注意的是，這個是能裝液體油的$(thing)油壺$()$(br2)它可以裝$(thing)大豆油$()、$(thing)橄欖油$()$(br2)用$(thing)鍋鏟$()右鍵點擊裝有油的$(thing)油壺$()能使鍋鏟粘上油脂",
+      "title": "油壺"
+    }
+  ]
+}

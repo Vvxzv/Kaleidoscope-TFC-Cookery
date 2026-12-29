@@ -1,0 +1,10 @@
+{
+  "dairy": 0.3,
+  "decay_modifier": 1.25,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:tea_egg"
+  },
+  "protein": 1.5,
+  "saturation": 1.2
+}

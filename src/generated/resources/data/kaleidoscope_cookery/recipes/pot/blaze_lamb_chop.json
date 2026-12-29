@@ -1,0 +1,26 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:raw_mutton"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:raw_mutton"
+      }
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:blaze_lamb_chop"
+  }
+}

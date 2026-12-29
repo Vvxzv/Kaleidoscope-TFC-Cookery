@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "item": "ktfcc:tea/tieguanyin"
+    },
+    {
+      "tag": "ktfcc:cloth"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:tieguanyin_tea_bag"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:mushroom_stew"
+  },
+  "saturation": 2.0,
+  "vegetables": 2.0
+}

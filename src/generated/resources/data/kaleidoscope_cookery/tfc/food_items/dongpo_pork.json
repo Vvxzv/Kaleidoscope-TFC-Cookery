@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:dongpo_pork"
+  },
+  "protein": 2.88,
+  "saturation": 9.0,
+  "vegetables": 0.6
+}

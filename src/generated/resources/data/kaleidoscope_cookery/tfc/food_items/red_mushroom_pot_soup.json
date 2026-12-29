@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 1.0,
+  "hunger": 6,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:red_mushroom_pot_soup"
+  },
+  "saturation": 4.0,
+  "vegetables": 4.8,
+  "water": 40.0
+}

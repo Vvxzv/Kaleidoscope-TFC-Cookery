@@ -1,0 +1,15 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "tfc:metal/double_sheet/wrought_iron"
+  },
+  "result": {
+    "item": "kaleidoscope_cookery:oil_pot"
+  },
+  "rules": [
+    "bend_last",
+    "hit_second_last",
+    "bend_third_last"
+  ],
+  "tier": 3
+}

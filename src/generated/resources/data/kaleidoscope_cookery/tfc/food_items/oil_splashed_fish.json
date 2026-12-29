@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 18,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:oil_splashed_fish"
+  },
+  "protein": 4.0,
+  "saturation": 15.0,
+  "vegetables": 2.0
+}

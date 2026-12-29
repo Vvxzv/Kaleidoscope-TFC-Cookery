@@ -1,0 +1,8 @@
+// 1.20.1	2026-12-29T15:58:43.8439189	Loot Tables
+ab6da57688b0c1adf7a964f98009405bdb28b602 data/ktfcc/loot_tables/blocks/mugwort.json
+75ab131f353f3c0766502d1de031eaee04ca073a data/ktfcc/loot_tables/blocks/pan.json
+6c5844cd1554f8960268012da699aa7864980262 data/ktfcc/loot_tables/blocks/tea_tree/biluochun.json
+241dee32c279c4929338f8fce7d7f9c5b33c3212 data/ktfcc/loot_tables/blocks/tea_tree/oolong.json
+6c0934bb52b48c6b8f4e143eb68e2e2a05f08b29 data/ktfcc/loot_tables/blocks/wild_mugwort.json
+c5d297c8d24d2a6a56edb814e7dea4c6883a0eb8 data/ktfcc/loot_tables/blocks/wild_tea_tree/biluochun.json
+5deaea2fbfcfcd39b36078fee643258e7a578739 data/ktfcc/loot_tables/blocks/wild_tea_tree/oolong.json

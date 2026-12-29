@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 1.0,
+  "grain": 1.92,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:fried_caterpillar"
+  },
+  "protein": 2.4,
+  "saturation": 12.0
+}

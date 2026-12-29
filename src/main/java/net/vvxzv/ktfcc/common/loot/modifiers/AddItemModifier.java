@@ -26,7 +26,7 @@ public class AddItemModifier extends LootModifier {
             ).apply(inst, AddItemModifier::new)
     );
 
-    protected AddItemModifier(LootItemCondition[] conditionsIn, Item addedItemIn, int count) {
+    public AddItemModifier(LootItemCondition[] conditionsIn, Item addedItemIn, int count) {
         super(conditionsIn);
         this.addedItem = addedItemIn;
         this.count = count;

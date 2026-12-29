@@ -2,6 +2,7 @@ package net.vvxzv.ktfcc.mixin.block.entity;
 
 import com.github.ysbbbbbb.kaleidoscopecookery.blockentity.BaseBlockEntity;
 import com.github.ysbbbbbb.kaleidoscopecookery.blockentity.kitchen.PotBlockEntity;
+import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.FoodBiteRegistry;
 import net.dries007.tfc.common.TFCTags;
 import net.dries007.tfc.common.capabilities.food.DynamicBowlHandler;
 import net.dries007.tfc.common.capabilities.food.FoodCapability;
@@ -11,13 +12,15 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.vvxzv.ktfcc.Config;
-import net.vvxzv.ktfcc.common.registry.Items;
+import net.vvxzv.ktfcc.common.registry.KTCItems;
 import net.vvxzv.ktfcc.common.utils.AllTags;
 import net.vvxzv.ktfcc.common.utils.Utils;
 import org.spongepowered.asm.mixin.Mixin;
@@ -26,6 +29,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.ArrayList;
@@ -55,14 +59,6 @@ public abstract class PotBlockEntityMixin extends BaseBlockEntity {
         super(entityType, pos, state);
     }
 
-    @Inject(method = "addIngredient", at = @At("HEAD"), cancellable = true, remap = false)
-    public void addIngredient(Level level, LivingEntity user, ItemStack itemStack, CallbackInfoReturnable<Boolean> cir) {
-        IFood iFood = FoodCapability.get(itemStack);
-        if(iFood != null && iFood.isRotten()){
-            cir.setReturnValue(false);
-        }
-    }
-
     @Inject(method = "hasHeatSource", at = @At("RETURN"), cancellable = true, remap = false)
     private void heatSource(Level level, CallbackInfoReturnable<Boolean> cir){
         BlockState belowState = level.getBlockState(this.worldPosition.below());
@@ -83,6 +79,19 @@ public abstract class PotBlockEntityMixin extends BaseBlockEntity {
 
     @Shadow(remap = false)
     protected abstract void applySuspiciousRecipe();
+
+    @Inject(method = "startCooking", at = @At("HEAD"), remap = false, cancellable = true)
+    private void applyDarknessRecipe (Level level, CallbackInfo ci) {
+        if(Utils.hasRottenFoodIgnoreRottenFlesh(this.inputs)) {
+            this.carrier = Ingredient.of(Items.BOWL);
+            this.result = FoodBiteRegistry.getItem(FoodBiteRegistry.DARK_CUISINE).getDefaultInstance();
+            this.currentTick = 200;
+            this.stirFryCount = 0;
+            this.status = 1;
+            this.refresh();
+            ci.cancel();
+        }
+    }
 
     @Redirect(method = "startCooking", at = @At(value = "INVOKE", target = "Lcom/github/ysbbbbbb/kaleidoscopecookery/blockentity/kitchen/PotBlockEntity;applySuspiciousRecipe()V"), remap = false)
     private void addDishRecipe(PotBlockEntity instance) {
@@ -106,7 +115,7 @@ public abstract class PotBlockEntityMixin extends BaseBlockEntity {
     @Unique
     private void setDynamicNutrientRecipe() {
         float[] nutrients = Utils.getFinalNutrients(this.inputs, this.getDynamicNutrientMultiplier(), this.getMaxDynamicNutrient());
-        ItemStack resultItem = new ItemStack(Items.DISHES.get(Utils.matchMainNutrient(nutrients)).get());
+        ItemStack resultItem = new ItemStack(KTCItems.DISHES.get(Utils.matchMainNutrient(nutrients)).get());
 
         IFood food = FoodCapability.get(resultItem);
         if(food instanceof DynamicBowlHandler handler) {

@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:stove",
+  "name": "炉灶",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:stove",
+      "text": "需要给它添加燃料后，再点火，它才会燃烧。$(br2)$(thing)炉灶$()能给上方的方块提供群峦的热源。",
+      "title": "炉灶"
+    }
+  ]
+}

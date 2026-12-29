@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.5,
+  "grain": 1.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:braised_beef_rice_bowl"
+  },
+  "protein": 4.8,
+  "saturation": 6.0,
+  "vegetables": 3.0
+}

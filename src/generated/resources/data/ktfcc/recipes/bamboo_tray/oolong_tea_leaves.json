@@ -1,0 +1,11 @@
+{
+  "type": "kaleidoscope_cookery:bamboo_tray",
+  "duration": 900,
+  "ingredient": {
+    "item": "ktfcc:tea_leaves/oolong"
+  },
+  "result": {
+    "item": "ktfcc:tea/oolong"
+  },
+  "subtype": "drying"
+}

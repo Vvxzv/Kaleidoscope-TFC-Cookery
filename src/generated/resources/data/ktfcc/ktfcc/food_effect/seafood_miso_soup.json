@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 1200,
+      "id": "minecraft:water_breathing"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:seafood_miso_soup"
+  }
+}

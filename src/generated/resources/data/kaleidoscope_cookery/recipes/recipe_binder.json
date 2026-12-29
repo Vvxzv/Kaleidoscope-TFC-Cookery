@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "forge:string"
+    },
+    "b": {
+      "item": "minecraft:book"
+    },
+    "c": {
+      "item": "minecraft:leather"
+    }
+  },
+  "pattern": [
+    "ab",
+    "cb",
+    "ab"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:recipe_binder"
+  }
+}

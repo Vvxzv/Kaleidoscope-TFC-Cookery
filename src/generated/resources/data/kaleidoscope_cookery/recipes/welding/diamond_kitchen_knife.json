@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "combine_forging_bonus": true,
+  "first_input": {
+    "item": "kaleidoscope_cookery:iron_kitchen_knife"
+  },
+  "result": {
+    "item": "kaleidoscope_cookery:diamond_kitchen_knife",
+    "nbt": "{Damage:0}"
+  },
+  "second_input": {
+    "item": "tfc:powder/diamond"
+  },
+  "tier": 4
+}

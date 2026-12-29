@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 5.0,
+  "fruit": 0.75,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:sweet_berries"
+  },
+  "saturation": 0.2,
+  "water": 5.0
+}

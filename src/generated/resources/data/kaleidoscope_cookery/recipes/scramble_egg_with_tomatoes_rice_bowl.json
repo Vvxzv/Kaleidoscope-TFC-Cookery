@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:scramble_egg_with_tomatoes"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:cooked_rice"
+      }
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:scramble_egg_with_tomatoes_rice_bowl"
+  }
+}

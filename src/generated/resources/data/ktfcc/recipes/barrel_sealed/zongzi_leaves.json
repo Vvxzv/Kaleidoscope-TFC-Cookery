@@ -1,0 +1,19 @@
+{
+  "type": "tfc:barrel_sealed",
+  "duration": 20,
+  "input_fluid": {
+    "amount": 10,
+    "ingredient": {
+      "fluid": "tfc:lye"
+    }
+  },
+  "input_item": {
+    "count": 1,
+    "ingredient": {
+      "tag": "ktfcc:lotus"
+    }
+  },
+  "output_item": {
+    "item": "ktfcc:zongzi_leaves"
+  }
+}

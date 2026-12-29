@@ -42,6 +42,7 @@ import net.vvxzv.ktfcc.common.data.FoodEffect;
 import net.vvxzv.ktfcc.common.data.Oil;
 import net.vvxzv.ktfcc.common.data.Plate;
 import net.vvxzv.ktfcc.common.data.TeaEffect;
+import net.vvxzv.ktfcc.common.utils.AllTags;
 import net.vvxzv.ktfcc.common.utils.IDecaying;
 import net.vvxzv.ktfcc.compat.firmalife.FLEventHandler;
 import net.vvxzv.ktfcc.network.PacketHandler;
@@ -140,7 +141,7 @@ public class ForgeEventHandler {
                 return;
             }
 
-            if(stack.is(ItemTags.create(ResourceLocation.fromNamespaceAndPath(KaleidoscopeTFCCookery.MODID, "cant_place_when_rotten")))) {
+            if(stack.is(AllTags.Items.CANT_PLACE_WHEN_ROTTEN)) {
                 IFood food = FoodCapability.get(stack);
                 if (food != null && food.isRotten()) {
                     event.setCanceled(true);

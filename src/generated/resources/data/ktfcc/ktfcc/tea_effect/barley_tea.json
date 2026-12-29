@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 2400,
+      "id": "minecraft:speed"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:barley_tea"
+  }
+}

@@ -1,9 +1,0 @@
-{
-	"ingredient": {
-		"item": "kaleidoscope_cookery:spicy_rabbit_head"
-	},
-	"decay_modifier": 1.5,
-	"hunger": 10,
-	"vegetables": 2.4,
-	"protein": 1.2
-}

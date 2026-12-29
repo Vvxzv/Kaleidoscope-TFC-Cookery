@@ -182,16 +182,17 @@ dependencies {
 
     // patchouli
     implementation fg.deobf("curse.maven:patchouli-306770:6164575")
-    // tfc
-    implementation fg.deobf("curse.maven:terrafirmacraft-302973:7442504")
-    // firmalife
-    implementation fg.deobf("curse.maven:firmalife-453394:7602336")
+    //tfc
+    implementation fg.deobf("curse.maven:terrafirmacraft-302973:9510317")
+    //firmalife
+    implementation fg.deobf("curse.maven:firmalife-453394:8360236")
     //kaleidoscope-cookery
-    implementation fg.deobf("curse.maven:kaleidoscope-cookery-1309203:9019240")
+    implementation fg.deobf("curse.maven:kaleidoscope-cookery-1309203:10597287")
     // JEI
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jeiVersion}"))
     compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jeiVersion}"))
     runtimeOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jeiVersion}"))
+    implementation fg.deobf("curse.maven:mezzconfig-1689768:10459375")
     // jade
     implementation fg.deobf("curse.maven:jade-324717:6271651")
     // kubejs
@@ -205,11 +206,11 @@ dependencies {
     // probejs
     implementation fg.deobf("curse.maven:probejs-585406:5227399")
     // jech
-    implementation fg.deobf("curse.maven:just-enough-characters-250702:7411324")
+    implementation fg.deobf("curse.maven:just-enough-characters-250702:10433608")
     // jei copy
-    implementation fg.deobf("curse.maven:jei-copy-recipe-json-1375689:7364314")
+    implementation fg.deobf("curse.maven:jei-copy-recipe-json-1375689:9333190")
 
-    implementation fg.deobf("curse.maven:farmers-delight-398521:8083474")
+    implementation fg.deobf("curse.maven:farmers-delight-398521:8765179")
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

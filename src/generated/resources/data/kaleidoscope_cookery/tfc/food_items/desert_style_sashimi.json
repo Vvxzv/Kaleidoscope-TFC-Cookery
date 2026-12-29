@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 3.0,
+  "fruit": 0.8,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:desert_style_sashimi"
+  },
+  "protein": 2.56,
+  "saturation": 4.0
+}

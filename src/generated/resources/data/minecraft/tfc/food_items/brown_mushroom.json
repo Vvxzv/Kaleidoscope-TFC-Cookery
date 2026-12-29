@@ -1,0 +1,8 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 2,
+  "ingredient": {
+    "item": "minecraft:brown_mushroom"
+  },
+  "vegetables": 1.0
+}

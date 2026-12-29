@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 18,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+  },
+  "protein": 1.92,
+  "saturation": 10.0,
+  "vegetables": 2.4
+}

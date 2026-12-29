@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_cookery:millstone",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "tfc:foods/flour"
+    }
+  },
+  "result": {
+    "item": "kaleidoscope_cookery:flour"
+  }
+}

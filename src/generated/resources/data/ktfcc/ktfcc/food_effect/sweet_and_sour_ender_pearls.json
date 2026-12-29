@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 700,
+      "id": "kaleidoscope_cookery:flatulence"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_ender_pearls"
+  }
+}

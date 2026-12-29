@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "amount": 100,
+        "ingredient": {
+          "fluid": "minecraft:water"
+        }
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:flour"
+      }
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "kaleidoscope_cookery:raw_dough"
+  }
+}

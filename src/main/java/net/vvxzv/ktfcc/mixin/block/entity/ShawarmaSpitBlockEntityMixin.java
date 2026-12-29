@@ -56,23 +56,22 @@ public class ShawarmaSpitBlockEntityMixin extends BaseBlockEntity {
                     this.cookingItem = itemStack.split(8);
                     this.cookedItem = recipe.assemble(inventory, level.registryAccess());
                     this.cookedItem.setCount(this.cookingItem.getCount());
-                    FoodCapability.updateFoodFromPrevious(this.cookingItem, this.cookedItem);
                     FoodCapability.applyTrait(this.cookedItem, FoodTraits.SHAWARMA_COOKED);
                     this.cookTime = 500;
 
                     this.refresh();
 
-                    if (level instanceof ServerLevel) {
+                    if (level instanceof ServerLevel serverLevel) {
                         BlockPos pos = this.worldPosition;
-                        level.playSound(
+                        serverLevel.playSound(
                                 null,
                                 pos.getX() + 0.5,
                                 pos.getY() + 0.5,
                                 pos.getZ() + 0.5,
                                 SoundEvents.ITEM_FRAME_ADD_ITEM,
                                 SoundSource.BLOCKS,
-                                0.5F + level.random.nextFloat(),
-                                level.random.nextFloat() * 0.7F + 0.6F
+                                0.5F + serverLevel.random.nextFloat(),
+                                serverLevel.random.nextFloat() * 0.7F + 0.6F
                         );
                     }
                     return true;

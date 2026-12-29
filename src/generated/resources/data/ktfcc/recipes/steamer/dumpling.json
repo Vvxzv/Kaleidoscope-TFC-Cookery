@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "ktfcc:raw_dumpling"
+    }
+  },
+  "result": {
+    "item": "kaleidoscope_cookery:dumpling"
+  }
+}

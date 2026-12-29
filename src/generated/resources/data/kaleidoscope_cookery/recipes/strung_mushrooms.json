@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:brown_mushroom"
+      }
+    }
+  },
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:strung_mushrooms"
+  }
+}

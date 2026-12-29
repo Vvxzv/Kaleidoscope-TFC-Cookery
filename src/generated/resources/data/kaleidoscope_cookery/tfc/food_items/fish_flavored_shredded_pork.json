@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+  },
+  "protein": 3.6,
+  "saturation": 3.0,
+  "vegetables": 3.0
+}

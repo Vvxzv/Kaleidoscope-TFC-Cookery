@@ -1,0 +1,21 @@
+{
+  "type": "ktfcc:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "tfc:blocks/crop/cabbage"
+    },
+    {
+      "block": "tfc:crop/cabbage",
+      "condition": "minecraft:block_state_property",
+      "properties": {
+        "age": "5"
+      }
+    },
+    {
+      "chance": 0.3,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "kaleidoscope_cookery:caterpillar"
+}

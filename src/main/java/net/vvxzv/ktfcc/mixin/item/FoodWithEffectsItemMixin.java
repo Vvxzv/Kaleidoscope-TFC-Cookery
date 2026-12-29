@@ -13,6 +13,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.Level;
 import net.vvxzv.ktfcc.Config;
+import net.vvxzv.ktfcc.common.data.Effect;
 import net.vvxzv.ktfcc.common.data.FoodEffect;
 import net.vvxzv.ktfcc.common.utils.Utils;
 import org.jetbrains.annotations.NotNull;
@@ -54,10 +55,10 @@ public class FoodWithEffectsItemMixin extends Item {
         FoodEffect foodEffect = FoodEffect.get(stack);
         if(foodEffect != null) {
             this.effectInstances.clear();
-            List<MobEffectInstance> effects = foodEffect.getEffects();
+            List<Effect> effects = foodEffect.getEffects();
             if(!effects.isEmpty()) {
-                for (MobEffectInstance effect: effects) {
-                    this.effectInstances.add(new MobEffectInstance(effect));
+                for (Effect effect: effects) {
+                    this.effectInstances.add(new MobEffectInstance(effect.effect(), effect.duration(), effect.amplifier()));
                 }
             }
         }

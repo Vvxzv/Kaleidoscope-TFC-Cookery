@@ -1,0 +1,16 @@
+{
+  "type": "kaleidoscope_cookery:chopping_board",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "ktfcc:foods/cooked_beef"
+    }
+  },
+  "model_id": "kaleidoscope_cookery:cooked_cow_offal",
+  "result": [
+    {
+      "count": 2,
+      "item": "kaleidoscope_cookery:cooked_cow_offal"
+    }
+  ]
+}

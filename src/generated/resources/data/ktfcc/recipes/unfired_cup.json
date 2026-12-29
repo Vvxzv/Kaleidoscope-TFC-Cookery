@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tfc:ceramic/unfired_flower_pot"
+    }
+  ],
+  "result": {
+    "item": "ktfcc:unfired_cup"
+  }
+}

@@ -1,0 +1,4 @@
+// 1.20.1	2026-12-29T15:58:43.8558685	Tags for minecraft:block mod id ktfcc
+db6195d77bd598771b111d12750ba39f41fe35c7 data/ktfcc/tags/blocks/heat_source.json
+708f7f9f2c2b3c70b8017938c98def51b86b5275 data/ktfcc/tags/blocks/plant_drops_extra_straw.json
+b25da54f03ed44a7e06cede951d1683f7388be03 data/tfc/tags/blocks/charcoal_cover_whitelist.json

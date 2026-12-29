@@ -1,0 +1,7 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 2,
+  "ingredient": {
+    "item": "minecraft:wheat"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:cooked_rice"
+      }
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl"
+  }
+}

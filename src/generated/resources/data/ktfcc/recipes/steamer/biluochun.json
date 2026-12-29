@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": {
+    "item": "ktfcc:tea_leaves/biluochun"
+  },
+  "result": {
+    "item": "ktfcc:tea/biluochun"
+  }
+}

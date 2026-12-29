@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "tfc:lumber"
+    },
+    "b": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "c": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bcb"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:long_bench"
+  }
+}

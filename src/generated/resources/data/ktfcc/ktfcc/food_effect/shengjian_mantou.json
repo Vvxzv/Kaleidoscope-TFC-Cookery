@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 1600,
+      "id": "kaleidoscope_cookery:warmth"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:shengjian_mantou"
+  }
+}

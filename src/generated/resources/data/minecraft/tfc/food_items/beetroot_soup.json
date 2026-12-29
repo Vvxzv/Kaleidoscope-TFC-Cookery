@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:beetroot_soup"
+  },
+  "saturation": 6.0,
+  "vegetables": 3.0
+}

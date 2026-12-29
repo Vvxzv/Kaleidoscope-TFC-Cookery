@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": {
+    "item": "ktfcc:tea_leaves/oolong"
+  },
+  "result": {
+    "item": "ktfcc:tea/tieguanyin"
+  }
+}

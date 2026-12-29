@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 3.0,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:cold_style_sashimi"
+  },
+  "protein": 2.56,
+  "saturation": 4.0,
+  "water": 15.0
+}

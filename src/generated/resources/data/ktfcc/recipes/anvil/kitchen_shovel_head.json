@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "apply_forging_bonus": true,
+  "input": {
+    "item": "tfc:metal/ingot/wrought_iron"
+  },
+  "result": {
+    "item": "ktfcc:kitchen_shovel_head"
+  },
+  "rules": [
+    "hit_last",
+    "hit_second_last",
+    "upset_third_last"
+  ],
+  "tier": 3
+}

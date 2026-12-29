@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:spicy_blood_stew"
+  },
+  "protein": 2.88,
+  "saturation": 14.0,
+  "vegetables": 2.4
+}

@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:shawarma_spit",
+  "name": "烤肉",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:shawarma_spit",
+      "text": "它需要放置在熱源方塊上，並且用紅石訊號才會開始烤制。",
+      "title": "旋風烤肉塔"
+    }
+  ]
+}

@@ -10,7 +10,6 @@ import net.dries007.tfc.util.collections.IndirectHashCollection;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
-import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -27,7 +26,7 @@ public class TeaEffect extends ItemDefinition {
             "tea_effect", TeaEffect::new, TeaEffect::new, TeaEffect::encode, TeaEffect.Packet::new
     );
 
-    private final List<MobEffectInstance> mobEffects = new ArrayList<>();
+    private final List<Effect> effects = new ArrayList<>();
 
     public TeaEffect(ResourceLocation id, JsonObject json) {
         super(id, Ingredient.fromJson(JsonHelpers.get(json, "ingredient")));
@@ -39,29 +38,29 @@ public class TeaEffect extends ItemDefinition {
             if (effect != null) {
                 int duration = JsonHelpers.getAsInt(object, "duration");
                 int amplifier = JsonHelpers.getAsInt(object, "amplifier");
-                this.mobEffects.add(new MobEffectInstance(effect, duration, amplifier));
+                this.effects.add(new Effect(effect, duration, amplifier));
             }
         }
     }
 
     public TeaEffect(ResourceLocation id, FriendlyByteBuf buffer) {
         super(id, Ingredient.fromNetwork(buffer));
-        List<MobEffectInstance> list = buffer.readList(buf ->
-                new MobEffectInstance(
+        List<Effect> list = buffer.readList(buf ->
+                new Effect(
                         MobEffect.byId(buf.readVarInt()),
                         buf.readVarInt(),
                         buf.readVarInt()
                 )
         );
-        this.mobEffects.addAll(list);
+        this.effects.addAll(list);
     }
 
     public void encode(FriendlyByteBuf buffer) {
         this.ingredient.toNetwork(buffer);
         buffer.writeCollection(this.getEffects(), (buf, effect) -> {
-            buf.writeVarInt(MobEffect.getId(effect.getEffect()));
-            buf.writeVarInt(effect.getDuration());
-            buf.writeVarInt(effect.getAmplifier());
+            buf.writeVarInt(MobEffect.getId(effect.effect()));
+            buf.writeVarInt(effect.duration());
+            buf.writeVarInt(effect.amplifier());
         });
     }
 
@@ -79,12 +78,8 @@ public class TeaEffect extends ItemDefinition {
         return null;
     }
 
-    public List<MobEffectInstance> getEffects() {
-        List<MobEffectInstance> list = new ArrayList<>();
-        for (MobEffectInstance effect: this.mobEffects) {
-            list.add(new MobEffectInstance(effect));
-        }
-        return list;
+    public List<Effect> getEffects() {
+        return this.effects;
     }
 
     public static class Packet extends DataManagerSyncPacket<TeaEffect> {

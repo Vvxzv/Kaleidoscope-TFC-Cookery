@@ -1,0 +1,14 @@
+{
+  "type": "tfc:knapping",
+  "knapping_type": "tfc:clay",
+  "pattern": [
+    "     ",
+    "a   a",
+    "a   a",
+    "a   a",
+    "aaaaa"
+  ],
+  "result": {
+    "item": "ktfcc:unfired_enamel_basin"
+  }
+}

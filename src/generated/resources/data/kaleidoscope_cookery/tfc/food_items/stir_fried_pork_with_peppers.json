@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+  },
+  "protein": 3.6,
+  "saturation": 2.0,
+  "vegetables": 3.0
+}

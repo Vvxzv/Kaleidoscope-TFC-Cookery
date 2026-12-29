@@ -1,6 +1,8 @@
 package net.vvxzv.ktfcc.common.registry;
 
+import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.CandiedSkewerBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.PlateBlock;
+import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.StackableFoodBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.food.FoodBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.ModBlocks;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -32,10 +34,13 @@ public class BlockEntities {
     );
 
     private static Block[] getDecayingFoodBlocks() {
-        Stream<Block> foodBlocks = BuiltInRegistries.BLOCK.stream().filter(block -> block instanceof FoodBlock);
-        Stream<Block> plateBlocks = BuiltInRegistries.BLOCK.stream().filter(block -> block instanceof PlateBlock);
+        Stream<Block> foodBlocks = BuiltInRegistries.BLOCK.stream()
+                .filter(block -> block instanceof FoodBlock || block instanceof StackableFoodBlock || block instanceof CandiedSkewerBlock);
+
+        Stream<Block> plateBlocks = BuiltInRegistries.BLOCK.stream()
+                .filter(block -> block instanceof PlateBlock);
+
         List<Block> blocks = new ArrayList<>(Stream.concat(foodBlocks, plateBlocks).toList());
-        blocks.add(ModBlocks.BAMBOO_TUBE_RICE.get());
         return blocks.toArray(Block[]::new);
     }
 
@@ -61,7 +66,7 @@ public class BlockEntities {
             "oil_pot",
             () -> BlockEntityType.Builder.of(
                     OilPotBlockEntity::new,
-                    Blocks.OIL_POT.get()
+                    KTCBlocks.OIL_POT.get()
             ).build(null)
     );
 }

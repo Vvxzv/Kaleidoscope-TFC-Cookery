@@ -31,7 +31,7 @@ import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.wrapper.PlayerMainInvWrapper;
 import net.vvxzv.ktfcc.Config;
-import net.vvxzv.ktfcc.common.registry.Items;
+import net.vvxzv.ktfcc.common.registry.KTCItems;
 import net.vvxzv.ktfcc.common.utils.AllTags;
 import net.vvxzv.ktfcc.common.utils.Utils;
 import org.jetbrains.annotations.NotNull;
@@ -78,14 +78,14 @@ public class RecipeItemMixin {
     }
 
     @Inject(method = "getPotRecipeResult", at = @At("HEAD"), cancellable = true, remap = false)
-    private void getPotRecipeResult(Level level, RecipeManager recipeManager, PotBlockEntity pot, List<ItemStack> inputs, ItemStack recordStack, CallbackInfoReturnable<Object> cir) {
+    private void getPotRecipeResult(Level level, RecipeManager recipeManager, PotBlockEntity pot, List<ItemStack> inputs, CallbackInfoReturnable<Object> cir) {
         SimpleContainer container = pot.getContainer();
         Optional<PotRecipe> potRecipe = recipeManager.getRecipeFor(ModRecipes.POT_RECIPE, container, level);
         Optional<FlexPotRecipe> flexPotRecipe = recipeManager.getRecipeFor(ModRecipes.FLEX_POT_RECIPE, container, level);
 
         if(potRecipe.isEmpty() && flexPotRecipe.isEmpty() && Utils.isValidItems(inputs, AllTags.Items.POT_INGREDIENT)) {
             float[] nutrients = Utils.getFinalNutrients(inputs, 0.8f, this.getMaxDynamicNutrient());
-            ItemStack stack = new ItemStack(Items.DISHES.get(Utils.matchMainNutrient(nutrients)).get());
+            ItemStack stack = new ItemStack(KTCItems.DISHES.get(Utils.matchMainNutrient(nutrients)).get());
             cir.setReturnValue(this.createRecipeResult(stack));
             cir.cancel();
         }
@@ -93,7 +93,7 @@ public class RecipeItemMixin {
     }
 
     @Inject(method = "getStockpotRecipeResult", at = @At("HEAD"), cancellable = true, remap = false)
-    private void getStockpotRecipeResult(Level level, RecipeManager recipeManager, StockpotBlockEntity stockpot, List<ItemStack> inputs, ItemStack recordStack, CallbackInfoReturnable<Object> cir) {
+    private void getStockpotRecipeResult(Level level, RecipeManager recipeManager, StockpotBlockEntity stockpot, List<ItemStack> inputs, CallbackInfoReturnable<Object> cir) {
         StockpotContainer container = stockpot.getContainer();
         Optional<StockpotRecipe> stockpotRecipe = recipeManager.getRecipeFor(ModRecipes.STOCKPOT_RECIPE, container, level);
         Optional<FlexStockpotRecipe> flexStockpotRecipe = recipeManager.getRecipeFor(ModRecipes.FLEX_STOCKPOT_RECIPE, container, level);
@@ -132,7 +132,7 @@ public class RecipeItemMixin {
     }
 
     @Inject(method = "handlePutRecipe", at = @At("HEAD"), cancellable = true, remap = false)
-    private void handlePutRecipe(Player player, RecipeItem.RecipeRecord _record, Runnable success, CallbackInfoReturnable<InteractionResult> cir) {
+    private static void handlePutRecipe(Player player, RecipeItem.RecipeRecord _record, Runnable success, CallbackInfoReturnable<InteractionResult> cir) {
         Reference2IntMap<Item> need = new Reference2IntOpenHashMap<>();
 
         for(ItemStack s : _record.input()) {

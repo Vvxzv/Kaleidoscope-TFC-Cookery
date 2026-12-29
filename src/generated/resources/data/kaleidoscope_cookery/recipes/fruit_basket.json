@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "forge:rods/wooden"
+    },
+    "b": {
+      "tag": "minecraft:planks"
+    },
+    "c": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "pattern": [
+    " a ",
+    "bcb",
+    "bbb"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:fruit_basket"
+  }
+}

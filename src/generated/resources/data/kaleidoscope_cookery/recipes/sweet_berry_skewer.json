@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "ktfcc:foods/red_berry"
+      }
+    },
+    "b": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:sweet_berry_skewer"
+  }
+}

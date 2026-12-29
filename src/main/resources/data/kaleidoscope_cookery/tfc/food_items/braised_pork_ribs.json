@@ -1,9 +1,0 @@
-{
-	"ingredient": {
-		"item": "kaleidoscope_cookery:braised_pork_ribs"
-	},
-	"decay_modifier": 2,
-	"hunger": 14,
-	"saturation": 16,
-	"protein": 3.84
-}

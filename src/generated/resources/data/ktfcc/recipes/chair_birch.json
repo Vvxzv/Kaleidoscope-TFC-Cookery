@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:wood/planks/birch_slab"
+    },
+    "b": {
+      "item": "tfc:wood/planks/birch_fence"
+    }
+  },
+  "pattern": [
+    "b  ",
+    "aaa",
+    "b b"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:chair_birch"
+  }
+}

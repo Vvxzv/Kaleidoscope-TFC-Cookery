@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:metal/chain/wrought_iron"
+    },
+    "b": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "pattern": [
+    "a a",
+    "aba",
+    "aaa"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:farmer_chest_plate"
+  }
+}

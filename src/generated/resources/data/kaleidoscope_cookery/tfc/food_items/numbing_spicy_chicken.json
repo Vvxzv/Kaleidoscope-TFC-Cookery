@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:numbing_spicy_chicken"
+  },
+  "protein": 2.4,
+  "saturation": 12.0,
+  "vegetables": 2.4,
+  "water": 20.0
+}

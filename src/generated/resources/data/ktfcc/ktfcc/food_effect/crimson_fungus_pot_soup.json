@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 2400,
+      "id": "minecraft:fire_resistance"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:crimson_fungus_pot_soup"
+  }
+}

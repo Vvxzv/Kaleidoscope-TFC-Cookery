@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:frost_lamb_chop"
+  },
+  "protein": 1.92,
+  "saturation": 6.0
+}

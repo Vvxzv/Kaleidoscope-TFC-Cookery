@@ -1,0 +1,13 @@
+{
+  "dairy": 0.37,
+  "decay_modifier": 2.5,
+  "grain": 2.0,
+  "hunger": 8,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:udon_noodle"
+  },
+  "protein": 4.37,
+  "saturation": 6.0,
+  "vegetables": 2.0,
+  "water": 15.0
+}

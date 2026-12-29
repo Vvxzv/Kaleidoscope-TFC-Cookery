@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 12000,
+      "id": "kaleidoscope_cookery:mustard"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:pufferfish_soup"
+  }
+}

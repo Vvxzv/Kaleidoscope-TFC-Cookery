@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:cooked_meatball"
+  },
+  "protein": 3.5,
+  "saturation": 2.0,
+  "vegetables": 1.5
+}

@@ -1,0 +1,11 @@
+{
+  "dairy": 0.72,
+  "decay_modifier": 2.0,
+  "fruit": 4.8,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:chorus_fried_egg"
+  },
+  "protein": 3.6,
+  "saturation": 9.0
+}

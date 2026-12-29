@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "kaleidoscope_cookery:raw_zongzi"
+    }
+  },
+  "result": {
+    "item": "kaleidoscope_cookery:zongzi"
+  }
+}

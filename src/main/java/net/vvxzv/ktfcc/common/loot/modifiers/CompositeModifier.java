@@ -19,7 +19,7 @@ public class CompositeModifier implements IGlobalLootModifier {
             ).apply(inst, CompositeModifier::new)
     );
 
-    protected CompositeModifier(List<IGlobalLootModifier> modifiers) {
+    public CompositeModifier(List<IGlobalLootModifier> modifiers) {
         this.modifiers = modifiers;
     }
 

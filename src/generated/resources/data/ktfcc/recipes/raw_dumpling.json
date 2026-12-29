@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "kaleidoscope_cookery:stuffed_dough_food"
+      }
+    }
+  ],
+  "result": {
+    "item": "ktfcc:raw_dumpling"
+  }
+}

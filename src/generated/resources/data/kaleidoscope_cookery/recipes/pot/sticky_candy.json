@@ -1,0 +1,17 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:dough"
+      }
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:sticky_candy"
+  }
+}

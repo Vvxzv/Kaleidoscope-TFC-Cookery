@@ -1,0 +1,8 @@
+{
+  "decay_modifier": 3.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:raw_cut_small_meats"
+  },
+  "protein": 0.8
+}

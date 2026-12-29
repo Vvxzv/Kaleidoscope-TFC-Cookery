@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "tag": "ktfcc:cloth"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:oolong_tea_bag"
+  }
+}

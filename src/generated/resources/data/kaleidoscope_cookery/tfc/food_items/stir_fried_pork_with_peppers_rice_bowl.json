@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.5,
+  "grain": 1.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+  },
+  "protein": 3.6,
+  "saturation": 4.0,
+  "vegetables": 3.0
+}

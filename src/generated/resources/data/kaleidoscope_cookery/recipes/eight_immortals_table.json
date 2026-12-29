@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "b": {
+      "tag": "tfc:lumber"
+    }
+  },
+  "pattern": [
+    "aba",
+    "bbb",
+    "aba"
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:eight_immortals_table"
+  }
+}

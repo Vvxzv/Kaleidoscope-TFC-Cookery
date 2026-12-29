@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "kaleidoscope_cookery:straw_hat"
+    },
+    "b": {
+      "tag": "forge:rods/wooden"
+    },
+    "c": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:pumpkin"
+      }
+    },
+    "d": {
+      "tag": "kaleidoscope_cookery:straw_bale"
+    }
+  },
+  "pattern": [
+    " a ",
+    "bcb",
+    " d "
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:scarecrow"
+  }
+}

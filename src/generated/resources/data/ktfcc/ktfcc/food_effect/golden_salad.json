@@ -1,0 +1,17 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 2000,
+      "id": "minecraft:resistance"
+    },
+    {
+      "amplifier": 1,
+      "duration": 200,
+      "id": "minecraft:regeneration"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:golden_salad"
+  }
+}

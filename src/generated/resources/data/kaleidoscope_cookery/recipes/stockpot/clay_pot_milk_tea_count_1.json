@@ -1,0 +1,16 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "carrier": {
+    "item": "tfc:ceramic/vessel"
+  },
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "tag": "kaleidoscope_cookery:tea_bags"
+    }
+  ],
+  "result": {
+    "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+  },
+  "soup_base": "minecraft:milk"
+}

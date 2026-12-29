@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 0.0,
+  "fruit": 1.0,
+  "hunger": 22,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:golden_salad"
+  },
+  "saturation": 30.0,
+  "vegetables": 1.0,
+  "water": 15.0
+}

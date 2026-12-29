@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:oil_pot"
+    }
+  ],
+  "result": {
+    "item": "ktfcc:oil_pot"
+  }
+}

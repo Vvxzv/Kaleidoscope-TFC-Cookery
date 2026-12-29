@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 2400,
+      "id": "kaleidoscope_cookery:projectile_dodge"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:biluochun"
+  }
+}

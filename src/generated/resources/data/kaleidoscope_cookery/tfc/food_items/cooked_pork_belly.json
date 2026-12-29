@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:cooked_pork_belly"
+  },
+  "protein": 2.0,
+  "saturation": 1.0
+}

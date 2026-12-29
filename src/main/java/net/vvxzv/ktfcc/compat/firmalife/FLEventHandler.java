@@ -27,6 +27,7 @@ public class FLEventHandler {
         bus.addListener(FLEventHandler::placeBlockInCellar);
         bus.addListener(FLEventHandler::removeCellarFoodTrait);
         bus.addListener(FLEventHandler::breakFoodBlock);
+        bus.addListener(FLEventHandler::removeCellar);
     }
 
     public static void placeBlockInCellar(PlayerInteractEvent.RightClickBlock event) {
@@ -92,5 +93,27 @@ public class FLEventHandler {
         }
 
         return FoodTraits.CELLAR_PRESERVED;
+    }
+
+    public static void removeCellar(BlockEvent.BreakEvent event) {
+        Level level = (Level) event.getLevel();
+        BlockPos pos = event.getPos();
+        BlockState state = level.getBlockState(pos);
+
+        if(state.is(FLBlocks.CLIMATE_STATION.get())) {
+            Set<BlockPos> cellarPositions = Mechanics.getCellar(level, pos, state);
+            if (cellarPositions != null) {
+                for (BlockPos b: cellarPositions) {
+                    if(level.getBlockEntity(b) instanceof IDecaying decay) {
+                        ItemStack stack = decay.getStack().copy();
+                        FoodCapability.removeTrait(stack, FoodTraits.CELLAR_PRESERVED);
+                        FoodCapability.removeTrait(stack, FoodTraits.CELLAR_PRESERVED_2);
+                        FoodCapability.removeTrait(stack, FoodTraits.CELLAR_PRESERVED_3);
+                        decay.setStack(stack);
+                        level.sendBlockUpdated(b, level.getBlockState(b), level.getBlockState(b), 3);
+                    }
+                }
+            }
+        }
     }
 }

@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 4.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:candied_caterpillar_skewer"
+  },
+  "protein": 1.5,
+  "saturation": 2.0
+}

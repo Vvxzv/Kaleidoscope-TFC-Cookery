@@ -7,6 +7,7 @@ import com.github.ysbbbbbb.kaleidoscopecookery.crafting.recipe.StockpotRecipe;
 import com.github.ysbbbbbb.kaleidoscopecookery.crafting.recipe.StockpotVisuals;
 import com.github.ysbbbbbb.kaleidoscopecookery.crafting.serializer.StockpotRecipeSerializer;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.ModSoupBases;
+import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.FoodBiteRegistry;
 import com.github.ysbbbbbb.kaleidoscopecookery.util.ItemUtils;
 import com.mojang.datafixers.util.Either;
 import net.dries007.tfc.common.TFCTags;
@@ -15,7 +16,6 @@ import net.dries007.tfc.common.capabilities.food.DynamicBowlHandler;
 import net.dries007.tfc.common.capabilities.food.FoodCapability;
 import net.dries007.tfc.common.capabilities.food.FoodData;
 import net.dries007.tfc.common.capabilities.food.IFood;
-import net.dries007.tfc.common.items.FluidContainerItem;
 import net.dries007.tfc.common.items.TFCItems;
 import net.dries007.tfc.util.Helpers;
 import net.minecraft.core.BlockPos;
@@ -26,6 +26,7 @@ import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -37,12 +38,12 @@ import net.vvxzv.ktfcc.KaleidoscopeTFCCookery;
 import net.vvxzv.ktfcc.common.utils.AllTags;
 import net.vvxzv.ktfcc.common.utils.Utils;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.ArrayList;
@@ -83,11 +84,6 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
 
     @Inject(method = "addIngredient", at = @At("HEAD"), cancellable = true, remap = false)
     public void addIngredient(Level level, LivingEntity user, ItemStack itemStack, CallbackInfoReturnable<Boolean> cir) {
-        IFood iFood = FoodCapability.get(itemStack);
-        if(iFood != null && iFood.isRotten()){
-            cir.setReturnValue(false);
-        }
-
         IFluidHandlerItem handler = Helpers.getCapability(itemStack, Capabilities.FLUID_ITEM);
         if(handler != null){
             cir.setReturnValue(false);
@@ -113,14 +109,10 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
     @Shadow(remap = false)
     protected abstract void sendActionBarMessage(LivingEntity user, String key, Object... args);
 
-    /**
-     * @author Vvxzv
-     * @reason 适配动态营养汤配方
-     */
-    @Overwrite(remap = false)
-    public boolean takeOutProduct(Level level, LivingEntity user, ItemStack stack) {
+    @Inject(method = "takeOutProduct", at = @At("HEAD"), cancellable = true, remap = false)
+    public void takeOutProduct(Level level, LivingEntity user, ItemStack stack, CallbackInfoReturnable<Boolean> cir) {
         if (this.hasLid()) {
-            return false;
+            cir.setReturnValue(false);
         } else if (this.status == 3 && !this.result.isEmpty() && this.takeoutCount > 0) {
             Ingredient carrier = StockpotRecipeSerializer.DEFAULT_CARRIER;
             if(this.recipeId.equals(ResourceLocation.fromNamespaceAndPath(KaleidoscopeTFCCookery.MODID, "dynamic"))) {
@@ -135,7 +127,7 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
             if (!carrier.isEmpty() && !carrier.test(stack)) {
                 Component carrierName = carrier.getItems()[0].getHoverName();
                 this.sendActionBarMessage(user, "tip.kaleidoscope_cookery.pot.need_carrier", carrierName);
-                return false;
+                cir.setReturnValue(false);
             } else {
                 ItemStack resultCopy = this.result.copyWithCount(1);
                 if(resultCopy.is(ItemTags.create(ResourceLocation.fromNamespaceAndPath("tfc", "soups")))) {
@@ -162,10 +154,10 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
                 }
 
                 this.refresh();
-                return true;
+                cir.setReturnValue(true);
             }
         } else {
-            return false;
+            cir.setReturnValue(false);
         }
     }
 
@@ -178,6 +170,18 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
             this.setDynamicNutrientRecipe();
         } else {
             this.applySuspiciousRecipe();
+        }
+    }
+
+    @Inject(method = "setRecipe", at = @At("HEAD"), cancellable = true, remap = false)
+    private void applyDarknessRecipe (Level levelIn, CallbackInfo ci) {
+        if(Utils.hasRottenFoodIgnoreRottenFlesh(this.inputs)) {
+            this.recipeId = StockpotRecipeSerializer.EMPTY_ID;
+            this.visuals = StockpotVisuals.DEFAULT;
+            this.result = FoodBiteRegistry.getItem(FoodBiteRegistry.DARK_CUISINE).getDefaultInstance();
+            this.currentTick = 300;
+            this.takeoutCount = 1;
+            ci.cancel();
         }
     }
 

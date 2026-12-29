@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "grain": 1.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl"
+  },
+  "protein": 3.51,
+  "saturation": 5.0
+}

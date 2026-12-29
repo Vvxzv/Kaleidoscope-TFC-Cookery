@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:braised_beef"
+  },
+  "protein": 4.8,
+  "saturation": 4.0,
+  "vegetables": 3.0
+}

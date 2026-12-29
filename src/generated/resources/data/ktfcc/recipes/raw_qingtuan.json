@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:flour/wheat"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "item": "ktfcc:mugwort_leaves"
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "amount": 100,
+        "ingredient": {
+          "fluid": "minecraft:water"
+        }
+      }
+    }
+  ],
+  "result": {
+    "item": "ktfcc:raw_qingtuan"
+  }
+}

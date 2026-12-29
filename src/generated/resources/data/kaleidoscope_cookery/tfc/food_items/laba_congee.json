@@ -1,0 +1,12 @@
+{
+  "decay_modifier": 1.5,
+  "grain": 2.66,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:laba_congee"
+  },
+  "protein": 1.33,
+  "saturation": 3.0,
+  "vegetables": 2.0,
+  "water": 25.0
+}

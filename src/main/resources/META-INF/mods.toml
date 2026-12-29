@@ -72,6 +72,6 @@ side = "BOTH"
 [[dependencies."${mod_id}"]]
 modId = "kaleidoscope_cookery"
 mandatory = true
-versionRange = "[1.4,)"
+versionRange = "[1.8,)"
 ordering = "AFTER"
 side = "BOTH"

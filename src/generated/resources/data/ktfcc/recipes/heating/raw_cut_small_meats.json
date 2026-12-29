@@ -1,0 +1,17 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "kaleidoscope_cookery:raw_cut_small_meats"
+  },
+  "result_item": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_food"
+      }
+    ],
+    "stack": {
+      "item": "kaleidoscope_cookery:cooked_cut_small_meats"
+    }
+  },
+  "temperature": 200.0
+}
