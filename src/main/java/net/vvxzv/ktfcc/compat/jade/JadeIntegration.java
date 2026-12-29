@@ -1,5 +1,6 @@
 package net.vvxzv.ktfcc.compat.jade;
 
+import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.CandiedSkewerBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.PlateBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.StackableFoodBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.drink.ClayPotMilkTeaBlock;
@@ -23,5 +24,6 @@ public class JadeIntegration implements IWailaPlugin {
         reg.registerBlockComponent(TeaTreeBlockComponentProvider.INSTANCE, TeaTreeBlock.class);
         reg.registerBlockComponent(MugwortBlockComponentProvider.INSTANCE, MugwortBlock.class);
         reg.registerBlockComponent(DecayingBlockComponentProvider.INSTANCE, ClayPotMilkTeaBlock.class);
+        reg.registerBlockComponent(DecayingBlockComponentProvider.INSTANCE, CandiedSkewerBlock.class);
     }
 }
