@@ -1,0 +1,17 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 700,
+      "id": "kaleidoscope_cookery:flatulence"
+    },
+    {
+      "amplifier": 0,
+      "duration": 3600,
+      "id": "minecraft:unluck"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:stargazy_pie"
+  }
+}

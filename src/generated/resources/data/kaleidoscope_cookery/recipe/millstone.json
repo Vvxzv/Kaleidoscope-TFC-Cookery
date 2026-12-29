@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "b": {
+      "tag": "c:rods/wooden"
+    },
+    "c": {
+      "item": "tfc:handstone"
+    },
+    "d": {
+      "item": "tfc:quern"
+    }
+  },
+  "pattern": [
+    " a ",
+    "bc ",
+    "ddd"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:millstone"
+  }
+}

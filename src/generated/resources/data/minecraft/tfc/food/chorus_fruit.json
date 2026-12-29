@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "fruit": 2.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:chorus_fruit"
+  },
+  "saturation": 1.0
+}

@@ -1,0 +1,35 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "ktfcc:foods/potato"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/raw_beef"
+        }
+      ]
+    },
+    {
+      "item": "tfc:powder/salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:braised_beef_with_potatoes"
+  },
+  "time": 0
+}

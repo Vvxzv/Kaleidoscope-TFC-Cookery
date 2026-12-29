@@ -1,0 +1,46 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "carrier": [],
+  "cooking_texture": "kaleidoscope_cookery:stockpot/rice_finished",
+  "finished_bubble_color": 15328219,
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:grain/rice"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:grain/rice"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:grain/rice"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "tfc:food/cooked_rice"
+  },
+  "time": 0
+}

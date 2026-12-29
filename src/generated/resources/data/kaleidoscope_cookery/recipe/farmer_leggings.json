@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:metal/chain/wrought_iron"
+    },
+    "b": {
+      "item": "minecraft:leather_leggings"
+    }
+  },
+  "pattern": [
+    "aba",
+    "a a",
+    "a a"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:farmer_leggings"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 6000,
+      "id": "minecraft:haste"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:crystal_lamb_chop"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "ktfcc:foods/chicken"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:mushrooms"
+        }
+      ]
+    },
+    {
+      "item": "tfc:powder/salt"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:chicken_and_mushroom_stew"
+  },
+  "time": 0
+}

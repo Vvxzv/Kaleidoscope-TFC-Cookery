@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 0.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:golden_carrot"
+  },
+  "saturation": 5.0,
+  "vegetables": 1.0
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "ktfcc:tea_leaves"
+    },
+    {
+      "tag": "tfc:sewing_light_cloth"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:butter_tea_bag"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "minecraft:brick"
+    },
+    "b": {
+      "item": "ktfcc:pan"
+    }
+  },
+  "pattern": [
+    "a a",
+    " b "
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:stockpot"
+  }
+}

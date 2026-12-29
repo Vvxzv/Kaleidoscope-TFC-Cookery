@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:candied_potato"
+  },
+  "saturation": 12.0,
+  "vegetables": 3.19
+}

@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 3.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:raw_meatball"
+  },
+  "protein": 2.0,
+  "vegetables": 1.0
+}

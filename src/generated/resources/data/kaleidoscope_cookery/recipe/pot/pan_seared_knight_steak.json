@@ -1,0 +1,70 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bone"
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/fruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/fruit"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/raw_beef"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/raw_beef"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:foods/raw_beef"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:pan_seared_knight_steak"
+  }
+}

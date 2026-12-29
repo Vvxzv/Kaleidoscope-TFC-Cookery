@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:chicken",
+    "kaleidoscope_cookery:raw_cut_small_meats",
+    "tfc:food/chicken",
+    "tfc:food/quail",
+    "tfc:food/pheasant",
+    "tfc:food/grouse",
+    "tfc:food/turkey",
+    "tfc:food/peafowl",
+    "tfc:food/duck"
+  ]
+}

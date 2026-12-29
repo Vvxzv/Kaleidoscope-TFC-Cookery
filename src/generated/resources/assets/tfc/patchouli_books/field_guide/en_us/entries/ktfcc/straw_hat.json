@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:straw_hat",
+  "name": "Straw Hat",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:straw_hat,kaleidoscope_cookery:straw_hat_flower",
+      "text": "When worn, breaking grass drops extra straw.",
+      "title": "Straw Hat"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dairy": 0.9,
+  "decay_modifier": 3.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:scramble_egg_with_tomatoes"
+  },
+  "protein": 4.5,
+  "saturation": 3.0,
+  "vegetables": 4.5,
+  "water": 10.0
+}

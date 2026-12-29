@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "c:cobblestones"
+    },
+    "b": {
+      "item": "tfc:thatch"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "aba"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:stove"
+  }
+}

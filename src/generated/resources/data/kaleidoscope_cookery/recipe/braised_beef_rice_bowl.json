@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:braised_beef"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:cooked_rice"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:braised_beef_rice_bowl"
+  }
+}

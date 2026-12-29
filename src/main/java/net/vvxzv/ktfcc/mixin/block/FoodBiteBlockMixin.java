@@ -35,8 +35,6 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-import java.util.List;
-
 @Mixin(FoodBiteBlock.class)
 public class FoodBiteBlockMixin extends FoodBlock implements EntityBlock {
 

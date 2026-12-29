@@ -1,0 +1,45 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "minecraft:pumpkin_pie"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:raw_fishes"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "tag": "c:raw_fishes"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:stargazy_pie"
+  }
+}

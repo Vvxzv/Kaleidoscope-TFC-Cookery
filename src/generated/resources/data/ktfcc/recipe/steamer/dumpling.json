@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": {
+    "type": "neoforge:intersection",
+    "children": [
+      {
+        "type": "tfc:not_rotten"
+      },
+      {
+        "item": "ktfcc:raw_dumpling"
+      }
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:dumpling"
+  }
+}

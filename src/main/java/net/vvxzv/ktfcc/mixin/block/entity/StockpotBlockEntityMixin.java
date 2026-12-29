@@ -7,6 +7,7 @@ import com.github.ysbbbbbb.kaleidoscopecookery.crafting.recipe.StockpotRecipe;
 import com.github.ysbbbbbb.kaleidoscopecookery.crafting.recipe.StockpotVisuals;
 import com.github.ysbbbbbb.kaleidoscopecookery.crafting.serializer.StockpotRecipeSerializer;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.ModSoupBases;
+import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.FoodBiteRegistry;
 import com.github.ysbbbbbb.kaleidoscopecookery.util.ItemUtils;
 import com.mojang.datafixers.util.Either;
 import net.dries007.tfc.common.TFCTags;
@@ -26,6 +27,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.level.Level;
@@ -45,6 +47,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(StockpotBlockEntity.class)
@@ -83,11 +86,6 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
 
     @Inject(method = "addIngredient", at = @At("HEAD"), cancellable = true)
     private void addIngredient(Level level, LivingEntity user, ItemStack itemStack, CallbackInfoReturnable<Boolean> cir) {
-        IFood iFood = FoodCapability.get(itemStack);
-        if(iFood != null && iFood.isRotten()){
-            cir.setReturnValue(false);
-        }
-
         IFluidHandler handler = itemStack.getCapability(Capabilities.FluidHandler.ITEM);
         if(handler != null){
             cir.setReturnValue(false);
@@ -113,6 +111,18 @@ public abstract class StockpotBlockEntityMixin extends BaseBlockEntity {
             this.setDynamicNutrientRecipe();
         } else {
             this.applySuspiciousRecipe();
+        }
+    }
+
+    @Inject(method = "setRecipe", at = @At("HEAD"), cancellable = true, remap = false)
+    private void applyDarknessRecipe (Level levelIn, CallbackInfo ci) {
+        if(Utils.hasRottenFoodIgnoreRottenFlesh(this.inputs)) {
+            this.recipeId = StockpotRecipeSerializer.EMPTY_ID;
+            this.visuals = StockpotVisuals.DEFAULT;
+            this.result = FoodBiteRegistry.getItem(FoodBiteRegistry.DARK_CUISINE).getDefaultInstance();
+            this.currentTick = 300;
+            this.takeoutCount = 1;
+            ci.cancel();
         }
     }
 

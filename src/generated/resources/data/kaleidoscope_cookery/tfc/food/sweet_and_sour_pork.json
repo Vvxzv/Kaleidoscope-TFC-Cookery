@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+  },
+  "protein": 3.51,
+  "saturation": 3.0
+}

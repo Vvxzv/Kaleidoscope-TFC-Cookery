@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 9600,
+      "id": "minecraft:speed"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:wild_mushroom_rabbit_soup"
+  }
+}

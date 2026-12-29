@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:borscht"
+  },
+  "protein": 4.0,
+  "saturation": 3.0,
+  "vegetables": 5.0,
+  "water": 30.0
+}

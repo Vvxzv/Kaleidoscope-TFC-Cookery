@@ -24,6 +24,6 @@ public class SickleItemMixin {
 
     @Redirect(method = "harvest", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/CropBlock;playerDestroy(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V"))
     private void harvest(net.minecraft.world.level.block.CropBlock instance, Level level, Player player, BlockPos pos, BlockState state, BlockEntity blockEntity, ItemStack stack) {
-        level.destroyBlock(pos, true);
+        level.destroyBlock(pos, true, player);
     }
 }

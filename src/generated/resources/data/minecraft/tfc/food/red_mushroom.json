@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "edible": false,
+  "hunger": 2,
+  "ingredient": {
+    "item": "minecraft:red_mushroom"
+  },
+  "vegetables": 1.0
+}

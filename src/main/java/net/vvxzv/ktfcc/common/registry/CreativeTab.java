@@ -20,9 +20,9 @@ public class CreativeTab {
                 "ktfcc_tab",
                 () -> CreativeModeTab.builder()
                         .title(Component.translatable("ktfcc.tab.name"))
-                        .icon(() -> new ItemStack(Blocks.WILD_TEA_TREES.get(Tea.BILUOCHUN).get()))
+                        .icon(() -> new ItemStack(KTCBlocks.WILD_TEA_TREES.get(Tea.BILUOCHUN).get()))
                         .displayItems((pParameters, pOutput) -> {
-                            Items.ITEMS.getEntries().forEach(item -> {
+                            KTCItems.ITEMS.getEntries().forEach(item -> {
                                 pOutput.accept(item.get());
                             });
                         })

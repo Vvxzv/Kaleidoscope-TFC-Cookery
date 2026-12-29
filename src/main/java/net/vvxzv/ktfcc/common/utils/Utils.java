@@ -6,17 +6,22 @@ import net.dries007.tfc.common.component.food.IFood;
 import net.dries007.tfc.common.component.food.Nutrient;
 import net.dries007.tfc.util.calendar.Month;
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import net.vvxzv.ktfcc.common.data.Effect;
 import net.vvxzv.ktfcc.common.data.FoodEffect;
 
 import java.util.ArrayList;
@@ -29,10 +34,10 @@ public class Utils {
     }
 
     public static void applyFoodEffect(FoodEffect foodEffect, LivingEntity entity) {
-        List<MobEffectInstance> effects = foodEffect.getEffects();
+        List<Effect> effects = foodEffect.getEffects();
         if(!effects.isEmpty()) {
-            for (MobEffectInstance effect: effects) {
-                entity.addEffect(new MobEffectInstance(effect));
+            for (Effect effect: effects) {
+                entity.addEffect(new MobEffectInstance(effect.effect(), effect.duration(), effect.amplifier()));
             }
         }
     }
@@ -174,5 +179,43 @@ public class Utils {
             }
         }
         return true;
+    }
+
+    public static boolean hasRottenFoodIgnoreRottenFlesh(List<ItemStack> itemStacks) {
+        for (ItemStack itemStack: itemStacks) {
+            if(itemStack.is(Items.ROTTEN_FLESH)) {
+                continue;
+            }
+
+            IFood food = FoodCapability.get(itemStack);
+            if(food != null && food.isRotten()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static Item getItem(String itemId) {
+        return getItem(ResourceLocation.parse(itemId));
+    }
+
+    public static Item getItem(ResourceLocation itemId) {
+        return BuiltInRegistries.ITEM.get(itemId);
+    }
+
+    public static Fluid getFluid(String fluidId) {
+        return getFluid(ResourceLocation.parse(fluidId));
+    }
+
+    public static Fluid getFluid(ResourceLocation fluidId) {
+        return BuiltInRegistries.FLUID.get(fluidId);
+    }
+
+    public static Block getBlock(String blockId) {
+        return getBlock(ResourceLocation.parse(blockId));
+    }
+
+    public static Block getBlock(ResourceLocation blockId) {
+        return BuiltInRegistries.BLOCK.get(blockId);
     }
 }

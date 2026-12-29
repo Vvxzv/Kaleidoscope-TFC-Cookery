@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:straw_hat",
+  "name": "草帽",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:straw_hat,kaleidoscope_cookery:straw_hat_flower",
+      "text": "佩戴时打草会掉落更多的干草",
+      "title": "草帽"
+    }
+  ]
+}

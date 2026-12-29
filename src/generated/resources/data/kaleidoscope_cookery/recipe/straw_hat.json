@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:straw"
+    },
+    "b": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    " a ",
+    " b ",
+    "aaa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:straw_hat"
+  }
+}

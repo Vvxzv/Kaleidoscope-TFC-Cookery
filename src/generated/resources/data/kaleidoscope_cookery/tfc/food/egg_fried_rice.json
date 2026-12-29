@@ -1,0 +1,11 @@
+{
+  "dairy": 0.6,
+  "decay_modifier": 2.0,
+  "grain": 1.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:egg_fried_rice"
+  },
+  "protein": 3.0,
+  "saturation": 4.0
+}

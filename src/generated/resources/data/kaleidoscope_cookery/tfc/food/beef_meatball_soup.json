@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 8,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:beef_meatball_soup"
+  },
+  "protein": 4.0,
+  "saturation": 8.0,
+  "vegetables": 1.25,
+  "water": 20.0
+}

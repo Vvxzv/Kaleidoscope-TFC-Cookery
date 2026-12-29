@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 4.5,
+  "fruit": 1.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:sweet_berry_skewer"
+  },
+  "saturation": 2.0,
+  "water": 10.0
+}

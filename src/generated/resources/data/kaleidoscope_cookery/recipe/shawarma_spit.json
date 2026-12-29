@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:metal/sheet/cast_iron"
+    },
+    "b": {
+      "item": "tfc:metal/rod/cast_iron"
+    }
+  },
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:shawarma_spit"
+  }
+}

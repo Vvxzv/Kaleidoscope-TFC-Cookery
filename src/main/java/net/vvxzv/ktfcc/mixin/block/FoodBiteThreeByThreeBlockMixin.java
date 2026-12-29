@@ -3,7 +3,7 @@ package net.vvxzv.ktfcc.mixin.block;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.food.FoodBiteBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.food.FoodBiteThreeByThreeBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.kitchen.NinePart;
-import com.github.ysbbbbbb.kaleidoscopecookery.blockentity.food.FoodBiteThreeByThreeBlockEntity;
+import com.github.ysbbbbbb.kaleidoscopecookery.blockentity.food.ColdCutHamSlicesBlockEntity;
 import net.dries007.tfc.util.Helpers;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -50,18 +50,13 @@ public class FoodBiteThreeByThreeBlockMixin extends FoodBiteBlock {
         }
     }
 
-    @Inject(method = "newBlockEntity", at = @At("HEAD"), cancellable = true)
-    private void newBlockEntity(BlockPos pos, BlockState state, CallbackInfoReturnable<BlockEntity> cir) {
-        cir.setReturnValue(new FoodBiteThreeByThreeBlockEntity(pos, state));
-    }
-
     @Inject(method = "handleRemove", at = @At("HEAD"), cancellable = true)
     private static void handleRemove(Level world, BlockPos pos, BlockState state, Player player, CallbackInfo ci) {
         if (!world.isClientSide) {
             NinePart part = state.getValue(PART);
             BlockPos centerPos = pos.subtract(new Vec3i(part.getPosX(), 0, part.getPosY()));
             BlockEntity blockEntity = world.getBlockEntity(centerPos);
-            if (blockEntity instanceof FoodBiteThreeByThreeBlockEntity) {
+            if (blockEntity instanceof ColdCutHamSlicesBlockEntity) {
                 for(int i = -1; i < 2; ++i) {
                     for(int j = -1; j < 2; ++j) {
                         BlockPos offsetPos = centerPos.offset(i, 0, j);

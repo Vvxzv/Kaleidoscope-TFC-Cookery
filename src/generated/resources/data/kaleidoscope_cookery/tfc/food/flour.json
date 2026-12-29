@@ -1,0 +1,7 @@
+{
+  "decay_modifier": 0.5,
+  "edible": false,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:flour"
+  }
+}

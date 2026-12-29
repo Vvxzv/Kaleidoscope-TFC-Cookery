@@ -9,8 +9,10 @@
     "ModArmorMaterialsMixin",
     "ScarecrowEntityMixin",
     "SimpleSoupBaseMixin",
+    "block.CandiedSkewerBlockMixin",
     "block.ChiliRistraBlockMixin",
     "block.ClayPotMilkTeaBlockMixin",
+    "block.ColdCutHamSlicesBlockMixin",
     "block.EnamelBasinBlockMixin",
     "block.FoodBiteBlockMixin",
     "block.FoodBiteOneByTwoBlockMixin",
@@ -23,7 +25,7 @@
     "block.StrungMushroomsBlockMixin",
     "block.entity.BambooTrayBlockEntityMixin",
     "block.entity.ChoppingBoardBlockEntityMixin",
-    "block.entity.FoodBiteThreeByThreeBlockEntityMixin",
+    "block.entity.ColdCutHamSlicesBlockEntityMixin",
     "block.entity.FruitBasketBlockEntityMixin",
     "block.entity.MillstoneBlockEntityMixin",
     "block.entity.PotBlockEntityMixin",
@@ -46,7 +48,7 @@
     "item.WithTooltipsItemMixin"
   ],
   "client" : [
-    "client.HamSlicesRenderMixin",
+    "client.ColdCutHamSlicesBlockEntityRenderMixin",
     "client.ScarecrowRenderMixin"
   ],
   "injectors" : {

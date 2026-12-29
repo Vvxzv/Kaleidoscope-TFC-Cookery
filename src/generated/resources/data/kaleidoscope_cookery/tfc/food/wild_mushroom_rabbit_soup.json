@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:wild_mushroom_rabbit_soup"
+  },
+  "protein": 1.25,
+  "saturation": 4.0,
+  "vegetables": 2.5,
+  "water": 20.0
+}

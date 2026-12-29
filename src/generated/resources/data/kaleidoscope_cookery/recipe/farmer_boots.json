@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:metal/chain/wrought_iron"
+    },
+    "b": {
+      "item": "minecraft:leather_boots"
+    }
+  },
+  "pattern": [
+    "a a",
+    "aba"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:farmer_boots"
+  }
+}

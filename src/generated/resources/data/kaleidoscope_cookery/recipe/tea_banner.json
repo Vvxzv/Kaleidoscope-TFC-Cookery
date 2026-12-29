@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "tfc:sewing_light_cloth"
+    },
+    "b": {
+      "item": "minecraft:red_dye"
+    },
+    "c": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "ab",
+    "c "
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:tea_banner"
+  }
+}

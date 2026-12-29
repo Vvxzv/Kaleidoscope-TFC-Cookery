@@ -1,0 +1,8 @@
+{
+  "decay_modifier": 2.0,
+  "hunger": 1,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:raw_noodles"
+  },
+  "saturation": 0.5
+}

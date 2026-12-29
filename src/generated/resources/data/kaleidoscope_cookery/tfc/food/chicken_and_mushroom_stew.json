@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:chicken_and_mushroom_stew"
+  },
+  "protein": 2.5,
+  "saturation": 4.0,
+  "vegetables": 2.5,
+  "water": 30.0
+}

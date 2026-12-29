@@ -1,0 +1,7 @@
+{
+  "decay_modifier": 1.5,
+  "edible": false,
+  "ingredient": {
+    "item": "ktfcc:tea_leaves/biluochun"
+  }
+}

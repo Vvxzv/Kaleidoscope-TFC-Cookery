@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:oil_pot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ktfcc:oil_pot"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "item": "ktfcc:tea/biluochun"
+    },
+    {
+      "tag": "tfc:sewing_light_cloth"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:biluochun_tea_bag"
+  }
+}

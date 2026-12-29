@@ -50,7 +50,6 @@ public class ShawarmaSpitBlockEntityMixin extends BaseBlockEntity {
                         this.cookingItem = itemStack.split(8);
                         this.cookedItem = recipe.assembleItem(itemStack);
                         this.cookedItem.setCount(this.cookingItem.getCount());
-                        FoodCapability.updateFoodFromPrevious(this.cookingItem, this.cookedItem);
                         FoodCapability.applyTrait(this.cookedItem, FoodTraits.SHAWARMA_COOKED);
                         this.cookTime = 500;
                         this.refresh();

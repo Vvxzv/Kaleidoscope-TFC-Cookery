@@ -1,0 +1,23 @@
+{
+  "type": "ktfcc:add_item",
+  "conditions": [
+    {
+      "condition": "ktfcc:block_tag",
+      "tag": "ktfcc:plant_drops_extra_straw"
+    },
+    {
+      "condition": "kaleidoscope_cookery:advance_block_match_tool",
+      "predicate": {
+        "items": "#kaleidoscope_cookery:straw_hat"
+      },
+      "slot": "head"
+    },
+    {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+        "items": "#tfc:tools/sharp"
+      }
+    }
+  ],
+  "item": "tfc:straw"
+}

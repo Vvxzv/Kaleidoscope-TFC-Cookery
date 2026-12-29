@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.0,
+  "grain": 1.6,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:donkey_burger"
+  },
+  "protein": 3.0,
+  "saturation": 3.0,
+  "vegetables": 2.0
+}

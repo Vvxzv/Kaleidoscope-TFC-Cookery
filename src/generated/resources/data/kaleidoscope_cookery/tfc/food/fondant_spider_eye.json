@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 3.0,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:fondant_spider_eye"
+  },
+  "protein": 2.34,
+  "saturation": 4.0
+}

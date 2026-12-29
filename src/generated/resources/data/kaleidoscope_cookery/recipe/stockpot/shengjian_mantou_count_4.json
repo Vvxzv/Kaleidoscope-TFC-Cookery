@@ -1,0 +1,55 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "carrier": [],
+  "ingredients": [
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:stuffed_dough_food"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:stuffed_dough_food"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:stuffed_dough_food"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "kaleidoscope_cookery:stuffed_dough_food"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "kaleidoscope_cookery:shengjian_mantou"
+  },
+  "time": 0
+}

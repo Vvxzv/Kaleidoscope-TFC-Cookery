@@ -1,0 +1,20 @@
+{
+  "type": "kaleidoscope_cookery:chopping_board",
+  "cut_count": 4,
+  "ingredient": {
+    "type": "neoforge:intersection",
+    "children": [
+      {
+        "type": "tfc:not_rotten"
+      },
+      {
+        "tag": "ktfcc:foods/mutton"
+      }
+    ]
+  },
+  "model_id": "kaleidoscope_cookery:raw_lamb_chops",
+  "result": {
+    "count": 2,
+    "id": "kaleidoscope_cookery:raw_lamb_chops"
+  }
+}

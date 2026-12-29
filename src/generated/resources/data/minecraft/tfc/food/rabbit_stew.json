@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 2.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:rabbit_stew"
+  },
+  "protein": 1.5,
+  "saturation": 6.0,
+  "vegetables": 3.5
+}

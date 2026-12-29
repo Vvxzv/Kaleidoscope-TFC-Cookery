@@ -1,0 +1,12 @@
+{
+  "dairy": 0.8,
+  "decay_modifier": 2.0,
+  "fruit": 1.28,
+  "grain": 0.8,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:stargazy_pie"
+  },
+  "protein": 2.88,
+  "saturation": 12.0
+}

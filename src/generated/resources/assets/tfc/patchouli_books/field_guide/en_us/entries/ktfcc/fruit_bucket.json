@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:fruit_basket",
+  "name": "Fruit Bucket",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:fruit_basket",
+      "text": "It can store 8 group of items, and the types of items that can be stored are the same as chests.$(br2)You can use it to quickly collect fruits from fruit trees",
+      "title": "Fruit Bucket"
+    }
+  ]
+}

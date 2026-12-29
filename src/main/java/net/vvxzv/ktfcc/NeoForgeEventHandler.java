@@ -39,6 +39,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 import net.vvxzv.ktfcc.common.block.entity.StoveBlockEntity;
 import net.vvxzv.ktfcc.common.data.DataManagers;
 import net.vvxzv.ktfcc.common.data.Plate;
+import net.vvxzv.ktfcc.common.utils.AllTags;
 import net.vvxzv.ktfcc.common.utils.IDecaying;
 import net.vvxzv.ktfcc.compat.firmalife.FLEventHandler;
 import net.vvxzv.ktfcc.network.DataManagerSyncPacket;
@@ -136,7 +137,7 @@ public class NeoForgeEventHandler {
                 return;
             }
 
-            if(stack.is(ItemTags.create(ResourceLocation.fromNamespaceAndPath(KaleidoscopeTFCCookery.MODID, "cant_place_when_rotten")))) {
+            if(stack.is(AllTags.Items.CANT_PLACE_WHEN_ROTTEN)) {
                 IFood food = FoodCapability.get(stack);
                 if (food != null && food.isRotten()) {
                     event.setCanceled(true);

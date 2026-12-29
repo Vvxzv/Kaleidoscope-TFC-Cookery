@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 2.0,
+  "grain": 1.5,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:dumpling"
+  },
+  "protein": 1.5,
+  "saturation": 3.0,
+  "vegetables": 1.5
+}

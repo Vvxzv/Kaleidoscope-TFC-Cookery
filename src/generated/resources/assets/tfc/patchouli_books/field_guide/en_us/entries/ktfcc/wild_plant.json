@@ -1,0 +1,19 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "ktfcc:wild_tea_tree/oolong",
+  "name": "Wild Plant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:tea_tree/oolong",
+      "text": "This mod add two kinds of tea tree. $(thing)Oolong Tea Tree $()and $(thing)Biluochun Tea Tree$()$(br2)Wild tea trees grow in forests with a certain temperature and precipitation. $(br2)$(c)Temperature$(): -8 ~ 35 °C$(br)$(9)Rain$(): 160 ~ 420 mm",
+      "title": "Tea Tree"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:mugwort",
+      "text": "Wild mugwort grows in forests with a certain temperature and precipitation. $(br2)$(c)Temperature$(): 0 ~ 35 °C$(br)$(9)Rain$(): 110 ~ 420 mm",
+      "title": "Mugwort"
+    }
+  ]
+}

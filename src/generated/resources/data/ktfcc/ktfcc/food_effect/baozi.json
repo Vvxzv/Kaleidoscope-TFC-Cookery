@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 1600,
+      "id": "minecraft:absorption"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:baozi"
+  }
+}

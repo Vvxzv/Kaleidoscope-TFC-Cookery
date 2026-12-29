@@ -131,29 +131,29 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 
 
-    implementation "curse.maven:jei-swift-copy-1507432:7890649"
+    implementation "curse.maven:jei-swift-copy-1507432:9697051"
 
     // patchouli
     runtimeOnly "curse.maven:patchouli-306770:6842247"
 
     // tfc
-    implementation "curse.maven:terrafirmacraft-302973:8365958"
+    implementation "curse.maven:terrafirmacraft-302973:9569280"
 
     // firmalife
-    implementation "curse.maven:firmalife-453394:8028300"
+    implementation "curse.maven:firmalife-453394:9399547"
 
     // kaleidoscope cookery
-    implementation "curse.maven:kaleidoscope-cookery-1309203:9019242"
+    implementation "curse.maven:kaleidoscope-cookery-1309203:10597292"
 
     //JEI
     compileOnly("mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}")
     runtimeOnly("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
 
+    implementation "curse.maven:mezzconfig-1689768:10459378"
+
     //KubeJS
     implementation "curse.maven:kubejs-238086:8083208"
     implementation "curse.maven:rhino-416294:7104526"
-
-    compileOnly "curse.maven:kubejs-tfc-841001:7453260"
 
     implementation "curse.maven:probejs-585406:8122173"
 
@@ -162,7 +162,7 @@ dependencies {
     implementation "curse.maven:just-enough-characters-250702:8117474"
 
     //jade
-    implementation "curse.maven:jade-324717:6853386"
+    implementation "curse.maven:jade-324717:10124526"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

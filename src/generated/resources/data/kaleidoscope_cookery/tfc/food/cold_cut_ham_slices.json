@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 1.5,
+  "edible": false,
+  "hunger": 30,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+  },
+  "protein": 2.5,
+  "saturation": 24.0
+}

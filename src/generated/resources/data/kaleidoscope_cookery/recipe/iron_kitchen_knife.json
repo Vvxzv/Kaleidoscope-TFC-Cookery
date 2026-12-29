@@ -1,0 +1,27 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "input_column": 1,
+  "key": {
+    "a": {
+      "item": "ktfcc:iron_kitchen_knife_head"
+    },
+    "b": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " a",
+    "b "
+  ],
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "kaleidoscope_cookery:iron_kitchen_knife"
+    }
+  }
+}

@@ -12,11 +12,10 @@ import net.neoforged.neoforge.common.loot.IGlobalLootModifier;
 import net.neoforged.neoforge.common.loot.LootModifier;
 import org.jetbrains.annotations.NotNull;
 
-import java.util.HashSet;
-import java.util.Set;
+import java.util.List;
 
 public class RemoveItemsModifier extends LootModifier {
-    private final Set<Item> itemsToRemove;
+    private final List<Item> itemsToRemove;
 
     public static final MapCodec<RemoveItemsModifier> CODEC = RecordCodecBuilder.mapCodec(
             inst -> inst.group(
@@ -25,16 +24,16 @@ public class RemoveItemsModifier extends LootModifier {
                             .listOf()
                             .fieldOf("targets")
                             .xmap(
-                                    HashSet::new,
-                                    set -> set.stream().toList()
+                                    List::copyOf,
+                                    List::copyOf
                             )
-                            .forGetter(m -> (HashSet<Item>) m.itemsToRemove)
+                            .forGetter(m -> m.itemsToRemove)
             ).apply(inst, RemoveItemsModifier::new)
     );
 
-    protected RemoveItemsModifier(LootItemCondition[] conditionsIn, Set<Item> itemsToRemove) {
+    public RemoveItemsModifier(LootItemCondition[] conditionsIn, List<Item> itemsToRemove) {
         super(conditionsIn);
-        this.itemsToRemove = itemsToRemove;
+        this.itemsToRemove = List.copyOf(itemsToRemove);
     }
 
     @NotNull

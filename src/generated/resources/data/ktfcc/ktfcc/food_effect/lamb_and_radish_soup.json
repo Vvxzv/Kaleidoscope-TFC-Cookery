@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 6000,
+      "id": "kaleidoscope_cookery:tundra_strider"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:lamb_and_radish_soup"
+  }
+}

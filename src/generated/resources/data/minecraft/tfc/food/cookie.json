@@ -1,0 +1,10 @@
+{
+  "dairy": 0.2,
+  "decay_modifier": 1.0,
+  "grain": 1.0,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:cookie"
+  },
+  "saturation": 0.4
+}

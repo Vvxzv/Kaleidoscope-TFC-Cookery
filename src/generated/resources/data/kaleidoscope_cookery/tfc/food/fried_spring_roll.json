@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 1.0,
+  "grain": 1.28,
+  "hunger": 10,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:fried_spring_roll"
+  },
+  "protein": 1.92,
+  "saturation": 12.0,
+  "vegetables": 1.6
+}

@@ -4,7 +4,6 @@ import com.github.ysbbbbbb.kaleidoscopecookery.init.ModItems;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.KitchenShovelItem;
 import com.mojang.serialization.MapCodec;
 import net.dries007.tfc.common.fluids.FluidHelpers;
-import net.dries007.tfc.util.Helpers;
 import net.dries007.tfc.util.tooltip.Tooltips;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -39,13 +38,11 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
-import net.neoforged.neoforge.fluids.capability.IFluidHandlerItem;
 import net.vvxzv.ktfcc.common.block.entity.OilPotBlockEntity;
 import net.vvxzv.ktfcc.common.data.Oil;
-import net.vvxzv.ktfcc.common.registry.Blocks;
+import net.vvxzv.ktfcc.common.registry.KTCBlocks;
 import net.vvxzv.ktfcc.common.registry.DataComponent;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -58,7 +55,7 @@ public class OilPotBlock extends HorizontalDirectionalBlock implements EntityBlo
     private static final VoxelShape AABB = Block.box(5, 0, 5, 11, 10, 11);
 
     public OilPotBlock() {
-        super(Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.BELL).instabreak().pushReaction(PushReaction.DESTROY).sound(SoundType.LANTERN));
+        super(Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.BELL).instabreak().pushReaction(PushReaction.DESTROY).sound(SoundType.LANTERN).noLootTable());
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(HAS_OIL, false));
     }
 
@@ -128,7 +125,7 @@ public class OilPotBlock extends HorizontalDirectionalBlock implements EntityBlo
 
     @Override
     public @NotNull List<ItemStack> getDrops(@NotNull BlockState pState, LootParams.Builder pParams) {
-        ItemStack oilPotStack = new ItemStack(Blocks.OIL_POT.get());
+        ItemStack oilPotStack = new ItemStack(KTCBlocks.OIL_POT.get());
         BlockEntity blockEntity = pParams.getOptionalParameter(LootContextParams.BLOCK_ENTITY);
         if (blockEntity instanceof OilPotBlockEntity oilPot) {
             FluidStack fluidStack = oilPot.getFluidStack();

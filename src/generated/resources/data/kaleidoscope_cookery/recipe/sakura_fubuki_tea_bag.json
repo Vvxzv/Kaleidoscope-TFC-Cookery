@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "item": "ktfcc:tea/black"
+    },
+    {
+      "tag": "tfc:sewing_light_cloth"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+  }
+}

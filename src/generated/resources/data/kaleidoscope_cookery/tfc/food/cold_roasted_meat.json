@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 1.5,
+  "hunger": 12,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:cold_roasted_meat"
+  },
+  "protein": 2.0,
+  "saturation": 9.0
+}

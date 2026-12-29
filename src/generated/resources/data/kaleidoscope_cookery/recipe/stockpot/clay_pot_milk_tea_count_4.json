@@ -1,0 +1,26 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "carrier": {
+    "item": "tfc:ceramic/vessel"
+  },
+  "ingredients": [
+    {
+      "tag": "kaleidoscope_cookery:tea_bags"
+    },
+    {
+      "tag": "kaleidoscope_cookery:tea_bags"
+    },
+    {
+      "tag": "kaleidoscope_cookery:tea_bags"
+    },
+    {
+      "tag": "kaleidoscope_cookery:tea_bags"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "kaleidoscope_cookery:clay_pot_milk_tea"
+  },
+  "soup_base": "minecraft:milk",
+  "time": 0
+}

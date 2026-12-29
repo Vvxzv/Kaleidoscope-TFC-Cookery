@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.0,
+  "edible": false,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:warped_fungus"
+  },
+  "vegetables": 1.0
+}

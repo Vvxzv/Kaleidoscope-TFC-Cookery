@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "item": "ktfcc:tea/oolong"
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "tfc:food/barley_grain"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "tfc:food/barley_grain"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "tfc:food/barley_grain"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:intersection",
+      "children": [
+        {
+          "type": "tfc:not_rotten"
+        },
+        {
+          "item": "tfc:food/barley_grain"
+        }
+      ]
+    },
+    {
+      "tag": "tfc:sewing_light_cloth"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:barley_tea_bag"
+  }
+}

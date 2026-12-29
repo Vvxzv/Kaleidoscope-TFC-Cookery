@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 1.5,
+  "fruit": 1.6,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+  },
+  "protein": 3.84,
+  "saturation": 8.0
+}

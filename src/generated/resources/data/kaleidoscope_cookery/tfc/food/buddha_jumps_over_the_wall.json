@@ -1,0 +1,13 @@
+{
+  "dairy": 0.48,
+  "decay_modifier": 1.5,
+  "fruit": 1.6,
+  "hunger": 6,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+  },
+  "protein": 4.8,
+  "saturation": 8.0,
+  "vegetables": 2.4,
+  "water": 40.0
+}

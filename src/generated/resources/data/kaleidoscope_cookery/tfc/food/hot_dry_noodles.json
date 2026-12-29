@@ -1,0 +1,10 @@
+{
+  "decay_modifier": 1.5,
+  "grain": 2.4,
+  "hunger": 4,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:hot_dry_noodles"
+  },
+  "saturation": 4.0,
+  "vegetables": 3.0
+}

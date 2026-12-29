@@ -1,0 +1,19 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "ktfcc:wild_tea_tree/oolong",
+  "name": "野生植物",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:tea_tree/oolong",
+      "text": "模组里添加了两种茶树，$(thing)乌龙茶树$()和$(thing)绿茶树$()。$(br2)野生的茶树生长在一定温度和降水的树林之中。$(br2)$(c)温度$()：-8 ~ 35 °C$(br)$(9)降水$()：160 ~ 420 mm",
+      "title": "茶树"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:mugwort",
+      "text": "野生艾草生长在一定温度和降水的树林之中。$(br2)$(c)温度$()：0 ~ 35 °C$(br)$(9)降水$()：110 ~ 420 mm",
+      "title": "艾草"
+    }
+  ]
+}

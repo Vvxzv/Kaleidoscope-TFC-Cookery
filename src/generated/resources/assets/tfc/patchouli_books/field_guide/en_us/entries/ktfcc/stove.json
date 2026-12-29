@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:stove",
+  "name": "Stove",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:stove",
+      "text": "You need to add fuel to the stove before lit it.$(br2)$(thing)Stove $()can provide tfc heat sources for the above block.",
+      "title": "Stove"
+    }
+  ]
+}

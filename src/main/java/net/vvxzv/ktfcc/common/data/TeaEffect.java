@@ -19,15 +19,15 @@ import org.jetbrains.annotations.Nullable;
 import java.util.ArrayList;
 import java.util.List;
 
-public record TeaEffect(Ingredient ingredient, List<MobEffectInstance> mobEffects) {
+public record TeaEffect(Ingredient ingredient, List<Effect> effects) {
     public static final Codec<TeaEffect> CODEC = RecordCodecBuilder.create(i -> i.group(
             Ingredient.CODEC.fieldOf("ingredient").forGetter(c -> c.ingredient),
-            MobEffectInstance.CODEC.listOf().fieldOf("effects").forGetter(c -> c.mobEffects)
+            Effect.CODEC.listOf().fieldOf("effects").forGetter(c -> c.effects)
     ).apply(i, TeaEffect::new));
 
     public static final StreamCodec<RegistryFriendlyByteBuf, TeaEffect> STREAM_CODEC = StreamCodec.composite(
             Ingredient.CONTENTS_STREAM_CODEC, c -> c.ingredient,
-            ByteBufCodecs.collection(ArrayList::new, MobEffectInstance.STREAM_CODEC), TeaEffect::getEffects,
+            ByteBufCodecs.collection(ArrayList::new, Effect.STREAM_CODEC), TeaEffect::getEffects,
             TeaEffect::new
     );
 
@@ -51,11 +51,7 @@ public record TeaEffect(Ingredient ingredient, List<MobEffectInstance> mobEffect
         return null;
     }
 
-    public List<MobEffectInstance> getEffects() {
-        List<MobEffectInstance> list = new ArrayList<>();
-        for (MobEffectInstance effect: this.mobEffects) {
-            list.add(new MobEffectInstance(effect));
-        }
-        return list;
+    public List<Effect> getEffects() {
+        return this.effects;
     }
 }

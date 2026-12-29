@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "kaleidoscope_cookery:shawarma_spit",
+  "name": "Shawarma",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "kaleidoscope_cookery:shawarma_spit",
+      "text": "It needs to be placed on the heat source block and signaled with a redstone to start baking.",
+      "title": "Shawarma Spit"
+    }
+  ]
+}

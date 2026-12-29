@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:wood/planks/oak_slab"
+    },
+    "b": {
+      "item": "tfc:wood/fence/oak"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "b b"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:table_oak"
+  }
+}

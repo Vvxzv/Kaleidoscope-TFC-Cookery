@@ -19,7 +19,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.vvxzv.ktfcc.KaleidoscopeTFCCookery;
-import net.vvxzv.ktfcc.common.registry.Items;
+import net.vvxzv.ktfcc.common.registry.KTCItems;
 import net.vvxzv.ktfcc.common.utils.AllTags;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -87,7 +87,7 @@ public class PotRecipeCategory implements IRecipeCategory<PotRecipeCategory.PotR
                 .setBackground(this.slot, -1, -1);
 
         builder.addSlot(RecipeIngredientRole.OUTPUT, 126, 6)
-                .addItemStacks(Items.DISHES.values().stream().map((reg) -> new ItemStack(reg.get())).toList())
+                .addItemStacks(KTCItems.DISHES.values().stream().map((reg) -> new ItemStack(reg.get())).toList())
                 .setBackground(this.slot, -1, -1);
     }
 

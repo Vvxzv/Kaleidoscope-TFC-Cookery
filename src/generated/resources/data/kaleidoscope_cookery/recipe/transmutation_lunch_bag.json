@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "minecraft:leather"
+    },
+    "b": {
+      "item": "tfc:gem/amethyst"
+    }
+  },
+  "pattern": [
+    " a ",
+    "aba",
+    "aaa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:transmutation_lunch_bag"
+  }
+}

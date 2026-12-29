@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 2000,
+      "id": "minecraft:haste"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:samsa"
+  }
+}

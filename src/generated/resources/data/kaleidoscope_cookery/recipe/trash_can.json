@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "tfc:metal/sheet/cast_iron"
+    },
+    "b": {
+      "item": "tfc:composter"
+    }
+  },
+  "pattern": [
+    "aba",
+    " a "
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:trash_can"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "category": "tfc:ktfcc",
+  "icon": "ktfcc:oil_pot",
+  "name": "Oil Pot",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ktfcc:oil_pot,kaleidoscope_cookery:kitchen_shovel",
+      "text": "It is worth noting that this is an $(thing)oil pot $()that can hold liquid oil.$(br2)It can hold $(thing)Soybean Oil$(), $(thing)Olive Oil$(), $(thing)Canola Oil$()、$(thing)Tallow$()$(br2)Right Click on the $(thing)Oil Pot $()filled with oil with $(thing)Kitchen Shovel $()can make $(thing)Kitchen Shovel $()with oil.",
+      "title": "Oil Pot"
+    }
+  ]
+}

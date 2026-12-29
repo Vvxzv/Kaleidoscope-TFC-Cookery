@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "c:rods/wooden"
+    },
+    "b": {
+      "item": "tfc:metal/rod/cast_iron"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bbb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:kitchenware_racks"
+  }
+}

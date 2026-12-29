@@ -1,0 +1,11 @@
+{
+  "decay_modifier": 1.0,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:four_joy_meatball_soup"
+  },
+  "protein": 6.4,
+  "saturation": 16.0,
+  "vegetables": 3.2,
+  "water": 30.0
+}

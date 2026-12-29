@@ -1,0 +1,9 @@
+{
+  "decay_modifier": 2.75,
+  "fruit": 0.75,
+  "hunger": 4,
+  "ingredient": {
+    "item": "minecraft:melon_slice"
+  },
+  "saturation": 0.4
+}

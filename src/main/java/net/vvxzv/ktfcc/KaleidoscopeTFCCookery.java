@@ -20,8 +20,8 @@ public class KaleidoscopeTFCCookery {
     public static final String MODID = "ktfcc";
 
     public KaleidoscopeTFCCookery(IEventBus modEventBus, ModContainer modContainer) {
-        Items.ITEMS.register(modEventBus);
-        Blocks.BLOCKS.register(modEventBus);
+        KTCItems.ITEMS.register(modEventBus);
+        KTCBlocks.BLOCKS.register(modEventBus);
         BlockEntities.BLOCK_ENTITIES.register(modEventBus);
         LootConditions.LOOT_CONDITIONS.register(modEventBus);
         LootModifiers.LOOT_MODIFIER_SERIALIZERS.register(modEventBus);

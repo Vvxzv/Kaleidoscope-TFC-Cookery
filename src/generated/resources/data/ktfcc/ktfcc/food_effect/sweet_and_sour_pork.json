@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 1800,
+      "id": "kaleidoscope_cookery:vigor"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+  }
+}

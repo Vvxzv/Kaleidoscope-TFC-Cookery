@@ -21,6 +21,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.vvxzv.ktfcc.Config;
+import net.vvxzv.ktfcc.common.data.Effect;
 import net.vvxzv.ktfcc.common.data.FoodEffect;
 import net.vvxzv.ktfcc.common.utils.Utils;
 import org.spongepowered.asm.mixin.Final;
@@ -64,10 +65,10 @@ public abstract class BowlFoodBlockItemMixin extends BlockItem {
         FoodEffect foodEffect = FoodEffect.get(stack);
         if(foodEffect != null) {
             this.effectInstances.clear();
-            List<MobEffectInstance> effects = foodEffect.getEffects();
+            List<Effect> effects = foodEffect.getEffects();
             if(!effects.isEmpty()) {
-                for (MobEffectInstance effect: effects) {
-                    this.effectInstances.add(new MobEffectInstance(effect));
+                for (Effect effect: effects) {
+                    this.effectInstances.add(new MobEffectInstance(effect.effect(), effect.duration(), effect.amplifier()));
                 }
             }
         }

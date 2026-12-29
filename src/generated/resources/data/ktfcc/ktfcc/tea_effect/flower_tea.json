@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "amplifier": 0,
+      "duration": 400,
+      "id": "minecraft:regeneration"
+    }
+  ],
+  "ingredient": {
+    "item": "kaleidoscope_cookery:flower_tea"
+  }
+}

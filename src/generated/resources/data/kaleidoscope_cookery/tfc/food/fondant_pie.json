@@ -1,0 +1,12 @@
+{
+  "dairy": 1.06,
+  "decay_modifier": 1.0,
+  "fruit": 1.7,
+  "grain": 1.06,
+  "hunger": 14,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:fondant_pie"
+  },
+  "protein": 1.59,
+  "saturation": 12.0
+}

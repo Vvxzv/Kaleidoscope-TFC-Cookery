@@ -1,0 +1,11 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "ktfcc:unfired_cup"
+  },
+  "result_item": {
+    "count": 1,
+    "id": "kaleidoscope_cookery:empty_cup"
+  },
+  "temperature": 1399.0
+}

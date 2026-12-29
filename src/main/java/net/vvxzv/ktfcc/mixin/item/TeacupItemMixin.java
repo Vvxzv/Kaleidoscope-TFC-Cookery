@@ -11,6 +11,7 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.level.Level;
 import net.vvxzv.ktfcc.Config;
+import net.vvxzv.ktfcc.common.data.Effect;
 import net.vvxzv.ktfcc.common.data.TeaEffect;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -20,6 +21,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Mixin(TeacupItem.class)
@@ -34,9 +36,9 @@ public class TeacupItemMixin {
     private void addEffect(TeacupItem instance, Level level, LivingEntity entity) {
         TeaEffect tea = TeaEffect.get(new ItemStack(instance));
         if(tea != null) {
-            List<MobEffectInstance> effects = tea.getEffects();
-            for (MobEffectInstance effect: effects) {
-                entity.addEffect(effect);
+            List<Effect> effects = tea.getEffects();
+            for (Effect effect: effects) {
+                entity.addEffect(new MobEffectInstance(effect.effect(), effect.duration(), effect.amplifier()));
             }
         }
     }
@@ -63,10 +65,14 @@ public class TeacupItemMixin {
     private void addTooltip(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag tooltipFlag, CallbackInfo ci) {
         TeaEffect tea = TeaEffect.get(stack);
         if(tea != null) {
-            List<MobEffectInstance> effects = tea.getEffects();
+            List<Effect> effects = tea.getEffects();
+            List<MobEffectInstance> mobEffectInstances = new ArrayList<>();
+            for (Effect effect: effects) {
+                mobEffectInstances.add(new MobEffectInstance(effect.effect(), effect.duration(), effect.amplifier()));
+            }
             if(!effects.isEmpty()) {
                 tooltip.add(CommonComponents.space());
-                PotionContents.addPotionTooltip(effects, tooltip::add, 1.0F, context.tickRate());
+                PotionContents.addPotionTooltip(mobEffectInstances, tooltip::add, 1.0F, context.tickRate());
             }
         }
     }
